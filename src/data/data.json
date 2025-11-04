@@ -1,0 +1,23 @@
+[
+  { "id": 1, "status": "occupied", "reservation": null },
+  { "id": 2, "status": "available", "reservation": null },
+  { "id": 3, "status": "reserved", "reservation": { "user": "John Doe", "time": "2:00 PM", "duration": "2 hours" } },
+  { "id": 4, "status": "occupied", "reservation": null },
+  { "id": 5, "status": "available", "reservation": null },
+  { "id": 6, "status": "available", "reservation": null },
+  { "id": 7, "status": "reserved", "reservation": { "user": "Jane Smith", "time": "3:30 PM", "duration": "1 hour" } },
+  { "id": 8, "status": "occupied", "reservation": null },
+  { "id": 9, "status": "available", "reservation": null },
+  { "id": 10, "status": "occupied", "reservation": null },
+  { "id": 11, "status": "available", "reservation": null },
+  { "id": 12, "status": "reserved", "reservation": { "user": "Mike Johnson", "time": "4:15 PM", "duration": "3 hours" } },
+  { "id": 13, "status": "available", "reservation": null },
+  { "id": 14, "status": "occupied", "reservation": null },
+  { "id": 15, "status": "available", "reservation": null },
+  { "id": 16, "status": "available", "reservation": null },
+  { "id": 17, "status": "occupied", "reservation": null },
+  { "id": 18, "status": "reserved", "reservation": { "user": "Sarah Williams", "time": "5:00 PM", "duration": "2 hours" } },
+  { "id": 19, "status": "available", "reservation": null },
+  { "id": 20, "status": "occupied", "reservation": null }
+]
+
